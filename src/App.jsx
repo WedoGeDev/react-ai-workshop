@@ -9,6 +9,7 @@ import OcultarElementos from "./06-ocultar-elementos";
 import ComponenteEntradaControlada from "./07-componente-entrada-controlada";
 import FormularioMultiplesEntradas from "./08-formulario-multiple-entrada";
 import UseEffectHook from "./09-useEffect-hook";
+import ListaTareas from "./10-lista-tareas";
 
 function App() {
   function onClick() {
@@ -44,6 +45,8 @@ function App() {
         <FormularioMultiplesEntradas></FormularioMultiplesEntradas>
         <hr />
         <UseEffectHook></UseEffectHook>
+        <hr />
+        <ListaTareas></ListaTareas>
       </div>
     </>
   );
